@@ -1,0 +1,9 @@
+# Install GPU dependencies with setup_env.sh (pip + venv; CUDA wheel selected from the driver),
+# or manually:
+#   pip install --index-url https://download.pytorch.org/whl/cu130 "torch>=2.11.0,<2.12"
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.2
+torch>=2.11.0,<2.12
+# Only needed by preprocess.py (rebuild data/processed from raw CSVs).
+pandas>=2.0

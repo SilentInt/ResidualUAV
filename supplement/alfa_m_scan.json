@@ -1,0 +1,36 @@
+{
+  "dataset": "alfa",
+  "protocol": "7:3 session split",
+  "m_scan": [
+    {
+      "M": 25,
+      "M_actual": 25,
+      "meanseq": 0.983
+    },
+    {
+      "M": 50,
+      "M_actual": 50,
+      "meanseq": 0.9901
+    },
+    {
+      "M": 100,
+      "M_actual": 100,
+      "meanseq": 0.995
+    },
+    {
+      "M": 200,
+      "M_actual": 199,
+      "meanseq": 0.9958
+    },
+    {
+      "M": 400,
+      "M_actual": 199,
+      "meanseq": 0.9958
+    },
+    {
+      "M": 800,
+      "M_actual": 199,
+      "meanseq": 0.9958
+    }
+  ]
+}

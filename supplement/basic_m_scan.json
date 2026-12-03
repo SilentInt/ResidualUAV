@@ -1,0 +1,36 @@
+{
+  "dataset": "basic",
+  "protocol": "7:3 session split",
+  "m_scan": [
+    {
+      "M": 25,
+      "M_actual": 25,
+      "meanseq": 0.8952
+    },
+    {
+      "M": 50,
+      "M_actual": 50,
+      "meanseq": 0.9286
+    },
+    {
+      "M": 100,
+      "M_actual": 100,
+      "meanseq": 0.9431
+    },
+    {
+      "M": 200,
+      "M_actual": 200,
+      "meanseq": 0.959
+    },
+    {
+      "M": 400,
+      "M_actual": 400,
+      "meanseq": 0.9736
+    },
+    {
+      "M": 800,
+      "M_actual": 800,
+      "meanseq": 0.9869
+    }
+  ]
+}
